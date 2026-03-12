@@ -1,17 +1,51 @@
-# weather_app
+# 🌤 Smart Weather Advisor App
 
-A new Flutter project.
+A Flutter-based weather application that automatically detects the user's location using GPS and displays real-time weather information.  
+The app also provides smart clothing and safety recommendations based on current weather conditions such as temperature, rain, and humidity.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📱 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 📍 **GPS Location Detection** – Automatically fetch weather for the user's current location  
+- 🔎 **Search Weather by City** – Users can search weather for any city  
+- 🌡 **Real-Time Weather Data** – Powered by the OpenWeather API  
+- 📊 **Weather Forecast** – Displays upcoming hourly weather predictions  
+- 💨 **Additional Weather Insights**
+  - Humidity
+  - Wind Speed
+  - Pressure
+- 👕 **Smart Clothing Recommendations**
+- ☀️ **Weather Safety Advice**
+  - Apply sunscreen
+  - Carry umbrella
+  - Stay hydrated
+  - Wear appropriate clothing
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠 Tech Stack
+
+- **Flutter**
+- **Dart**
+- **OpenWeather API**
+- **Geolocator (GPS location detection)**
+- **HTTP Package**
+- **Material UI**
+
+---
+
+## 📸 Screenshots
+
+| Weather Screen | Weather Advice |
+|---------------|---------------|
+| ![Weather](screenshots/home.png) | ![Advice](screenshots/advice.png) |
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/Herostomo/smart-weather-advisor.git
