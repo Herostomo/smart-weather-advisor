@@ -39,7 +39,7 @@ The app also provides smart clothing and safety recommendations based on current
 
 | Weather Screen | Weather Advice |
 |---------------|---------------|
-| ![Weather](Screenshot_1773344566.png) | ![Advice](screenshots/advice.png) |
+| ![Weather](Screenshot_1773344566.png) | ![Advice](Screenshot_1773344570.png) |
 
 ---
 
